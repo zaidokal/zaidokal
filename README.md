@@ -53,4 +53,4 @@
 ## 📫 Let’s Connect
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/zaidokal/)
-- 👉 [Visit My Website](https://www.zaidokal.com)
+- 👉 [Visit My Website](https://www.zaidokal.com/r/github-link)
